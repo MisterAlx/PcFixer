@@ -4,6 +4,9 @@
 
 Game won't start, says Secure Boot or TPM is missing, or the anti-cheat won't load? PcFixer scans your PC, tells you in plain words what's wrong, and repairs what Windows allows.
 
+> ### 🧪 Alpha test
+> This app is in **Alpha test**. Some things may not work as intended, and we update the app every day. If something does not work, update to the newest version first (the app does it for you).
+
 <p align="center">
   <a href="https://github.com/MisterAlx/PcFixer/releases/latest/download/PcFixer.exe">
     <img src="https://img.shields.io/badge/%E2%AC%87%20Download-PcFixer-2ea44f?style=for-the-badge" alt="Download PcFixer">
