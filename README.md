@@ -17,7 +17,7 @@ Game won't start, says Secure Boot or TPM is missing, or the anti-cheat won't lo
 
 ---
 
-## What it checks
+## 🔍 What it checks
 
 - **Windows requirements:** TPM 2.0, Secure Boot, UEFI boot mode and GPT disk
 - **Anti-cheat:** Easy Anti-Cheat, BattlEye, Riot Vanguard and FACEIT services
@@ -28,25 +28,43 @@ Game won't start, says Secure Boot or TPM is missing, or the anti-cheat won't lo
 
 Every result has a help button that explains the problem and what to do, step by step.
 
-## What it can fix
+## 🛠️ What it can fix
 
-- **Fix it for me:** turns on what can be turned on, repairs the anti-cheat services, syncs your clock and applies the safe Windows settings
-- **Repair tools:** system file scan, Windows image repair, disk check, temp file cleanup, Windows Management repair, DNS flush and runtime installers
+- **Fix it for me:** repairs only what the scan found: anti-cheat services, clock, safe Windows settings, temp files, runtimes, DNS, system files and the Windows image. You see each step on a progress screen.
+- **Advanced:** system file scan, Windows image repair, disk check, temp file cleanup, Windows Management repair, DNS flush and runtime installers
 - **Verify game files:** asks Steam to check and re-download any damaged ROB RUN file
 
-## How to use it
+## 🚀 How to use it
 
 1. Click **Download** above and run `PcFixer.exe`.
 2. Click **Yes** on the administrator prompt. Windows needs this for checks and repairs.
 3. Wait a few seconds for the scan, then click **Fix it for me**.
 4. Restart your PC if PcFixer asks you to.
 
-## Good to know
+## ⚠️ "PcFixer.exe isn't commonly downloaded" - what to do
+
+Your browser or Windows may show a warning the first time. **This does not mean the file is harmful.** Microsoft shows it for every new program that few people have downloaded yet, and the warning fades as more people use it.
+
+**1. In your browser (Edge or Chrome) 🌐**
+1. Open the download list and find `PcFixer.exe`.
+2. Click the **⋯** (three dots) next to it, then **Keep**.
+3. Click **Show more**, then **Keep anyway**.
+
+**2. When you run it (blue Windows box) 🛡️**
+1. Click **More info**.
+2. Click **Run anyway**.
+
+**3. Still blocked? 🔓**
+Right-click `PcFixer.exe` > **Properties**, tick **Unblock** at the bottom, click **OK**, then run it again.
+
+✅ **Is it safe?** PcFixer only checks and repairs your PC, and it is free. Download it only from this page.
+
+## 💡 Good to know
 
 - **It only checks and repairs your PC.** PcFixer is not an antivirus. It does not look for cheats, and it does not hide or remove traces of anything.
 - **Your files stay yours.** The only things it deletes are Windows temporary files, and only when you click the cleanup. It never touches your documents or games, and it never collects or sends your personal data.
 - **It keeps itself up to date.** The bell shows what's new in each version. Older versions lock and update automatically, so everyone always has the latest fixes.
-- **Windows may warn you the first time.** Click **More info**, then **Run anyway**. Windows shows this for every new program that few people have downloaded yet.
+- **Windows may warn you the first time.** See the section below. It is normal for every new program.
 - **What you need:** 64-bit Windows 10 or 11, with .NET Framework 4.8 (included in current Windows).
 - **Internet use:** it only connects to Microsoft (runtime downloads), Steam, Cloudflare (speed test) and GitHub (update checks).
 
