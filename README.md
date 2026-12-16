@@ -82,10 +82,11 @@ Right-click `PcFixer.exe` > **Properties**, tick **Unblock** at the bottom, clic
 
 - **It only checks and repairs your PC.** PcFixer is not an antivirus. It does not look for cheats, and it does not hide or remove traces of anything.
 - **Your files stay yours.** The only things it deletes are Windows temporary files, and only when you click the cleanup. It never touches your documents or games, and it never collects or sends your personal data.
+- **Maintenance locks.** If something needs fixing, the author can lock PcFixer, or a single button, for a while. You will see a short message, and it unlocks by itself when the work is done. The lock only switches PcFixer features off. It never touches your PC.
 - **It keeps itself up to date.** The bell shows what's new in each version. Older versions lock and update automatically, so everyone always has the latest fixes.
 - **Windows may warn you the first time.** See the section below. It is normal for every new program.
 - **What you need:** 64-bit Windows 10 or 11, with .NET Framework 4.8 (included in current Windows).
-- **Internet use:** it only connects to Microsoft (runtime downloads), Steam, Cloudflare (speed test) and GitHub (update checks).
+- **Internet use:** it only connects to Microsoft (runtime downloads), Steam, Cloudflare (speed test), GitHub (updates) and a small Cloudflare relay that delivers maintenance locks. The relay sees a random anonymous ID and the PcFixer version, only to count how many copies are open right now. No personal data is sent.
 
 ---
 
