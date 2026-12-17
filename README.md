@@ -86,7 +86,7 @@ Right-click `PcFixer.exe` > **Properties**, tick **Unblock** at the bottom, clic
 - **It keeps itself up to date.** The bell shows what's new in each version. Older versions lock and update automatically, so everyone always has the latest fixes.
 - **Windows may warn you the first time.** See the section below. It is normal for every new program.
 - **What you need:** 64-bit Windows 10 or 11, with .NET Framework 4.8 (included in current Windows).
-- **Internet use:** it only connects to Microsoft (runtime downloads), Steam, Cloudflare (speed test), GitHub (updates) and a small Cloudflare relay that delivers maintenance locks. The relay sees a random anonymous ID and the PcFixer version, only to count how many copies are open right now. If you press the thumbs up or down, that choice is sent with the same anonymous ID and version, so it is counted once per PC. No personal data is sent.
+- **Internet use:** it only connects to Microsoft (runtime downloads), Steam, Cloudflare (speed test), GitHub (updates) and a small Cloudflare relay that delivers maintenance locks. The relay sees a random anonymous ID and the PcFixer version, only to count how many copies are open right now. If you press the thumbs up or down, that choice is sent with the same anonymous ID and version, so it is counted once per PC. PcFixer also sends anonymous usage counts to the same relay: how many times each button was used and whether it finished OK or with problems, plus which error-code help pages were opened and used. These counts carry the same random anonymous ID and version. No file names, PC names, game data or other personal data is sent.
 
 ---
 
